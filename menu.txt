@@ -1,0 +1,13 @@
+Egg 1.00
+Bacon 1.25
+Hashed potatoes 1.25
+Grits 1.00
+Muffin .99
+French Toast 1.99
+Pancake 1.00
+Toast (white, wheat, rye) 0.50
+Coffee .75
+Tea .75
+Orange juice 1.25
+Apple Juice 1.50
+Milk 1.00
